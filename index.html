@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vitrine G30 - Seus Carros na Frente de Todos</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            dark: '#070a13',
+                            card: '#0f1424',
+                            accent: '#ff5500',
+                            accentHover: '#e04b00',
+                            redAccent: '#ff2a2a',
+                            border: '#1e2640',
+                            textMuted: '#94a3b8'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                        display: ['Space Grotesk', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #070a13;
+        }
+        .text-glow {
+            text-shadow: 0 0 20px rgba(255, 85, 0, 0.4);
+        }
+        .border-glow {
+            box-shadow: 0 0 15px rgba(255, 85, 0, 0.15);
+        }
+        .gradient-bg {
+            background: radial-gradient(circle at top, rgba(255, 85, 0, 0.12) 0%, rgba(7, 10, 19, 0) 70%);
+        }
+    </style>
+</head>
+<body class="text-white selection:bg-brand-accent selection:text-white overflow-x-hidden">
+
+    <!-- Header / Barra de Navegação -->
+    <header class="sticky top-0 z-50 bg-brand-dark/80 backdrop-blur-md border-b border-brand-border/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <!-- Logotipo Oficial da Vitrine G30 do GitHub com Fallback SVG -->
+                <div class="flex items-center">
+                    <img src="https://raw.githubusercontent.com/raissa-ux/G30/d814c979b02a0c4ec3d55b48aa075e1b61c6f515/VITRINE-G30.png" 
+                         alt="Vitrine G30 Logo" 
+                         class="h-10 w-auto object-contain" 
+                         onerror="this.style.display='none'; document.getElementById('header-svg-fallback').classList.remove('hidden');">
+                    
+                    <svg id="header-svg-fallback" class="w-10 h-10 text-brand-accent hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"></path>
+                    </svg>
+                </div>
+            </div>
+            <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-brand-textMuted">
+                <a href="#o-que-e" class="hover:text-white transition">O que é?</a>
+                <a href="#beneficios" class="hover:text-white transition">Benefícios</a>
+                <a href="#como-funciona" class="hover:text-white transition">Como Funciona</a>
+                <a href="#planos" class="hover:text-white transition">Planos</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Secção Hero -->
+    <section class="relative pt-12 pb-24 md:py-32 gradient-bg overflow-hidden">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center space-y-8">
+                
+                <div class="inline-flex items-center gap-2 bg-brand-accent/10 border border-brand-accent/30 px-4 py-2 rounded-full text-brand-accent font-semibold text-xs uppercase tracking-widest mx-auto">
+                    <span class="w-2 h-2 rounded-full bg-brand-accent animate-ping"></span>
+                    Parceria de Lançamento Auto Avaliar & G30 AI
+                </div>
+                
+                <h1 class="font-display text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.1] text-white max-w-4xl mx-auto">
+                    Seu Comprador está no maior <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-accent to-brand-redAccent">Plataforma B2B</span> da América Latina.
+                </h1>
+                
+                <p class="text-lg text-brand-textMuted max-w-2xl mx-auto leading-relaxed">
+                    Coloque seus veículos in destaque absoluto para mais de 20 mil compradores ativos. Venda carros de repasse <strong class="text-white">3x mais rápido</strong> e multiplique o lucro no final do mês.
+                </p>
+
+                <!-- Matriz de Estatísticas em Destaque (Reorganizada em 3 colunas) -->
+                <div class="grid grid-cols-3 gap-4 sm:gap-8 pt-12 border-t border-brand-border/60 max-w-3xl mx-auto">
+                    <div class="text-center">
+                        <p class="font-display text-3xl sm:text-4xl font-extrabold text-white">27K+</p>
+                        <p class="text-xs text-brand-textMuted mt-1">Carros vendidos por mês</p>
+                    </div>
+                    <div class="text-center">
+                        <p class="font-display text-3xl sm:text-4xl font-extrabold text-brand-accent">70%</p>
+                        <p class="text-xs text-brand-textMuted mt-1">Das Concessionárias no Brasil</p>
+                    </div>
+                    <div class="text-center">
+                        <p class="font-display text-3xl sm:text-4xl font-extrabold text-white">3X</p>
+                        <p class="text-xs text-brand-textMuted mt-1">Giro de estoque mais veloz</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Secção: O que é a Vitrine G30 -->
+    <section id="o-que-e" class="py-24 border-y border-brand-border/60 bg-brand-dark/40">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl mx-auto text-center mb-16 space-y-4">
+                <span class="text-brand-accent font-bold uppercase text-xs tracking-wider">A Solução Definitiva</span>
+                <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-white">O que é a Vitrine G30?</h2>
+                <p class="text-brand-textMuted text-lg leading-relaxed">
+                    É a solução tecnológica e comercial mais avançada do mercado para **gerir, expor e vender o stock de veículos** de forma altamente eficiente, assegurando máxima visibilidade e liquidez célere no ecossistema de revenda automóvel.
+                </p>
+            </div>
+
+            <!-- Grelha de Aliança Estratégica -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-stretch">
+                <!-- Coluna 1 -->
+                <div class="bg-brand-card border border-brand-border rounded-3xl p-8 hover:border-brand-accent/40 transition-all group flex flex-col justify-between">
+                    <div class="space-y-4">
+                        <div class="w-12 h-12 rounded-2xl bg-brand-accent/10 flex items-center justify-center text-brand-accent mb-6 group-hover:scale-110 transition-transform">
+                            <!-- Ícone de Aliança -->
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/></svg>
+                        </div>
+                        <h3 class="font-display text-xl font-bold text-white">Aliança Estratégica Inovadora</h3>
+                        <p class="text-brand-textMuted text-sm leading-relaxed">
+                            Esta solução exclusiva nasce de uma parceria estratégica e profunda entre a <strong>G30 AI</strong> e a <strong>Auto Avaliar</strong>. Nosso grande objetivo é fundir a consagrada inteligência de mercado e processos de venda consultiva com a robustez operacional da <strong class="text-white">maior plataforma de negócios de automóveis da América Latina</strong>.
+                        </p>
+                    </div>
+                    <div class="grid grid-cols-2 gap-4 mt-8 pt-6 border-t border-brand-border/40 text-xs">
+                        <div>
+                            <span class="text-brand-accent font-bold block">G30 AI</span>
+                            <span class="text-brand-textMuted">Metodologia e IA de conversão.</span>
+                        </div>
+                        <div>
+                            <span class="text-white font-bold block">AUTO AVALIAR</span>
+                            <span class="text-brand-textMuted">Maior rede de compradores B2B.</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Coluna 2 -->
+                <div class="bg-brand-card border border-brand-border rounded-3xl p-8 hover:border-brand-accent/40 transition-all group flex flex-col justify-between">
+                    <div class="space-y-4">
+                        <div class="w-12 h-12 rounded-2xl bg-brand-accent/10 flex items-center justify-center text-brand-accent mb-6 group-hover:scale-110 transition-transform">
+                            <!-- Ícone de Desafio -->
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/></svg>
+                        </div>
+                        <h3 class="font-display text-xl font-bold text-white">Resposta aos Desafios do Lojista</h3>
+                        <p class="text-brand-textMuted text-sm leading-relaxed">
+                            Em vez of dispersar veículos em canais genéricos de anúncios de retalho que trazem apenas leads frios, a Vitrine G30 direciona seu estoque diretamente para compradores profissionais ativos. Solucione de vez a dor do <strong class="text-white">giro lento de capital</strong>, reduza drasticamente o custo por lead (CAC) e venda sem precisar de integrações de sistemas complexas.
+                        </p>
+                    </div>
+                    <div class="grid grid-cols-2 gap-4 mt-8 pt-6 border-t border-brand-border/40 text-xs">
+                        <div>
+                            <span class="text-brand-accent font-bold block">LIQUIDEZ RÁPIDA</span>
+                            <span class="text-brand-textMuted">Menos dias com estoque travado.</span>
+                        </div>
+                        <div>
+                            <span class="text-white font-bold block">RESULTADO REAL</span>
+                            <span class="text-brand-textMuted">Transações fáceis, sem burocracia.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Comparador de Giro de Estoque -->
+    <section class="py-24 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl mx-auto text-center mb-16">
+                <span class="text-brand-accent font-bold uppercase text-xs tracking-wider">Aceleração Provada</span>
+                <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-white mt-2">Diferença Brutal no Giro de Capital</h2>
+                <p class="text-brand-textMuted mt-4">Compare o tempo de permanência do veículo no pátio com e sem a Vitrine G30.</p>
+            </div>
+
+            <!-- Layout dos Gráficos -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-stretch max-w-5xl mx-auto">
+                
+                <!-- Cartão: Sem Destaque -->
+                <div class="bg-brand-card/40 border border-brand-border/80 rounded-3xl p-8 relative overflow-hidden flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-6">
+                            <span class="text-sm font-semibold text-brand-textMuted uppercase tracking-wide">Fluxo Normal</span>
+                            <span class="bg-brand-border text-brand-textMuted px-3 py-1 rounded-full text-xs font-semibold">Sem Destaque</span>
+                        </div>
+                        <h4 class="font-display text-2xl font-bold text-slate-300">Carro parado no estoque</h4>
+                        <p class="text-brand-textMuted text-sm mt-2 leading-relaxed">
+                            O anúncio fica perdido entre milhares de concorrentes de varejo. Baixa atratividade de cliques e pouca urgência dos compradores profissionais.
+                        </p>
+                    </div>
+
+                    <div class="mt-8 pt-6 border-t border-brand-border/40">
+                        <div class="flex items-baseline justify-between mb-2">
+                            <span class="text-xs text-brand-textMuted">Tempo Médio de Venda</span>
+                            <span class="text-xl font-bold text-brand-redAccent">15 a 20 Dias</span>
+                        </div>
+                        <!-- Barra de Progresso do Atraso -->
+                        <div class="w-full h-3 bg-brand-dark rounded-full overflow-hidden">
+                            <div class="h-full bg-brand-redAccent rounded-full" style="width: 85%"></div>
+                        </div>
+                        <span class="text-[10px] text-brand-redAccent uppercase font-bold mt-2 block">Custo de oportunidade acumulando prejuízo</span>
+                    </div>
+                </div>
+
+                <!-- Cartão: Com Vitrine G30 -->
+                <div class="bg-brand-card border-2 border-brand-accent rounded-3xl p-8 relative overflow-hidden flex flex-col justify-between border-glow">
+                    <div class="absolute right-0 top-0 bg-brand-accent text-white text-xs font-bold px-4 py-1.5 rounded-bl uppercase tracking-wider">
+                        Recomendado
+                    </div>
+                    <div>
+                        <div class="flex items-center justify-between mb-6">
+                            <span class="text-sm font-semibold text-brand-accent uppercase tracking-wide">Fluxo Vitrine G30</span>
+                            <span class="bg-brand-accent/20 text-brand-accent px-3 py-1 rounded-full text-xs font-bold">Destaque Exclusivo</span>
+                        </div>
+                        <h4 class="font-display text-2xl font-bold text-white">Venda 3X Mais Rápido</h4>
+                        <p class="text-brand-textMuted text-sm mt-2 leading-relaxed">
+                            Posicionamento privilegiado na maior plataforma B2B. Visibilidade garantida logo de entrada para quem quer comprar na hora.
+                        </p>
+                    </div>
+
+                    <div class="mt-8 pt-6 border-t border-brand-border/40">
+                        <div class="flex items-baseline justify-between mb-2">
+                            <span class="text-xs text-brand-textMuted">Tempo Médio de Venda</span>
+                            <span class="text-3xl font-extrabold text-emerald-400 text-glow">2 a 5 Dias</span>
+                        </div>
+                        <!-- Barra de Progresso da Velocidade -->
+                        <div class="w-full h-3 bg-brand-dark rounded-full overflow-hidden">
+                            <div class="h-full bg-emerald-400 rounded-full" style="width: 25%"></div>
+                        </div>
+                        <span class="text-[10px] text-emerald-400 uppercase font-bold mt-2 block">Mais Liquidez, Caixa Livre em Horas</span>
+                        
+                        <!-- Observação sobre a especialista -->
+                        <div class="mt-4 p-3 bg-emerald-500/10 border border-emerald-500/20 rounded-xl">
+                            <p class="text-[11px] text-brand-textMuted leading-relaxed">
+                                <strong class="text-emerald-400">💡 Dica de Especialista:</strong> Contamos com uma especialista dedicada que irá direcionar suas ações para você conseguir vender seus carros de <span class="text-white font-semibold">2 a 5 dias</span>, seguindo rigorosamente os requisitos necessários.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefícios e Pilares Principais -->
+    <section id="beneficios" class="py-24 border-t border-brand-border/60 bg-brand-card/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl mx-auto text-center mb-20">
+                <span class="text-brand-accent font-bold uppercase text-xs tracking-wider">Benefícios Claros</span>
+                <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-white mt-2">Os 3 Pilares do Sucesso do Lojista</h2>
+                <p class="text-brand-textMuted mt-4">Criamos este produto com foco direto no que transforma o dia a dia do repasse automotivo brasileiro.</p>
+            </div>
+
+            <!-- Grelha de Pilares -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Pilar 1 -->
+                <div class="bg-brand-card border border-brand-border rounded-3xl p-8 hover:border-brand-accent/30 transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 bg-brand-accent/10 rounded-2xl flex items-center justify-center text-brand-accent mb-8">
+                            <!-- Ícone de Olho -->
+                            <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/></svg>
+                        </div>
+                        <h3 class="font-display text-xl font-bold text-white mb-4">Visibilidade Ampliada</h3>
+                        <p class="text-brand-textMuted text-sm leading-relaxed">
+                            A loja do parceiro ganha um canal exclusivo e de destaque absoluto dentro do ecossistema Auto Avaliar. Seu estoque é exposto de maneira profissional e limpa para milhares de compradores ávidos por repasses todos os dias.
+                        </p>
+                    </div>
+                    <div class="mt-8 pt-4 border-t border-brand-border/60">
+                        <span class="text-xs font-bold text-brand-accent tracking-wider uppercase">Foco: Tráfego e Volume</span>
+                    </div>
+                </div>
+
+                <!-- Pilar 2 -->
+                <div class="bg-brand-card border border-brand-border rounded-3xl p-8 hover:border-brand-accent/30 transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 bg-brand-accent/10 rounded-2xl flex items-center justify-center text-brand-accent mb-8">
+                            <!-- Ícone de Gestão -->
+                            <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4"/></svg>
+                        </div>
+                        <h3 class="font-display text-xl font-bold text-white mb-4">Gestão Simplificada</h3>
+                        <p class="text-brand-textMuted text-sm leading-relaxed">
+                            A administração do inventário é fluida e totalmente centralizada. O lojista cadastra e updates informações de forma ágil, intuitiva e sem retrabalho, poupando o precioso tempo operacional de sua equipe de vendas.
+                        </p>
+                    </div>
+                    <div class="mt-8 pt-4 border-t border-brand-border/60">
+                        <span class="text-xs font-bold text-brand-accent tracking-wider uppercase">Foco: Otimização de Processo</span>
+                    </div>
+                </div>
+
+                <!-- Pilar 3 -->
+                <div class="bg-brand-card border border-brand-border rounded-3xl p-8 hover:border-brand-accent/30 transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 bg-brand-accent/10 rounded-2xl flex items-center justify-center text-brand-accent mb-8">
+                            <!-- Ícone de Velocidade -->
+                            <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+                        </div>
+                        <h3 class="font-display text-xl font-bold text-white mb-4">Foco Direto na Venda</h3>
+                        <p class="text-brand-textMuted text-sm leading-relaxed">
+                            Uma ferramenta verdadeiramente focada em resultados reais. Utilizamos a inteligência analítica de mercado para posicionar seus veículos de maneira ultra-competitiva, otimizando o giro de estoque do início ao fim.
+                        </p>
+                    </div>
+                    <div class="mt-8 pt-4 border-t border-brand-border/60">
+                        <span class="text-xs font-bold text-brand-accent tracking-wider uppercase">Foco: Liquidez e Giro Mínimo</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Ganchos de Venda -->
+            <div class="mt-24 bg-brand-card border border-brand-border rounded-3xl p-8 sm:p-12 relative overflow-hidden">
+                <div class="absolute -right-24 -bottom-24 w-96 h-96 bg-brand-accent/5 rounded-full blur-3xl"></div>
+                
+                <h3 class="font-display text-2xl font-bold text-white text-center mb-12">Por que lojistas experientes preferem a Vitrine G30?</h3>
+                
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Gancho 1 -->
+                    <div class="space-y-3">
+                        <span class="text-brand-accent font-bold text-lg block">Público Altamente Qualificado</span>
+                        <p class="text-xs text-brand-textMuted leading-relaxed">
+                            Seu estoque fica exposto apenas a quem já respeita, conhece e confia no padrão de excelência G30. Não são "leads de redes sociais ou curiosos", mas sim compradores profissionais focados em conversão imediata.
+                        </p>
+                    </div>
+                    <!-- Gancho 2 -->
+                    <div class="space-y-3 border-y md:border-y-0 md:border-x border-brand-border/60 py-6 md:py-0 md:px-8">
+                        <span class="text-brand-accent font-bold text-lg block">Processo Sem Complicar</span>
+                        <p class="text-xs text-brand-textMuted leading-relaxed">
+                            O Anúncio é realizado de forma extremamente amigável, fluida e descomplicada. Ideal para equipes de vendas que não podem e não querem perder tempo com burocracias de sistemas complexos.
+                        </p>
+                    </div>
+                    <!-- Gancho 3 -->
+                    <div class="space-y-3 md:pl-4">
+                        <span class="text-brand-accent font-bold text-lg block">Ambiente Seguro e Confiável</span>
+                        <p class="text-xs text-brand-textMuted leading-relaxed">
+                            Todas as negociações ocorrem em uma atmosfera segura, desenvolvida especificamente para profissionais e lojistas experientes que sabem como o mercado funciona e falam a mesma língua que você.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Como Funciona Section -->
+    <section id="como-funciona" class="py-24 border-t border-brand-border/60 bg-brand-dark">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl mx-auto text-center mb-16">
+                <span class="text-brand-accent font-bold uppercase text-xs tracking-wider">Passo a Passo</span>
+                <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-white mt-2">Sem Enrolação. Como Funciona?</h2>
+                <p class="text-brand-textMuted mt-4">Do contrato à venda extra em questão de dias. Simples, prático e ágil.</p>
+            </div>
+
+            <!-- Trilha de Passos - Organizada em 5 colunas -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-8 relative">
+                <!-- Passo 1 -->
+                <div class="bg-brand-card/40 border border-brand-border/80 rounded-2xl p-6 relative">
+                    <span class="absolute -top-5 left-6 w-10 h-10 bg-brand-accent text-white font-display font-bold rounded-xl flex items-center justify-center shadow-lg">01</span>
+                    <h4 class="font-semibold text-lg text-white mt-4 mb-2">Contrata a Vitrine G30</h4>
+                    <p class="text-xs text-brand-textMuted leading-relaxed">Escolha abaixo o pacote ideal para sua escala atual de repasse (Bronze, Prata ou Ouro).</p>
+                </div>
+                <!-- Passo 2 -->
+                <div class="bg-brand-card/40 border border-brand-border/80 rounded-2xl p-6 relative">
+                    <span class="absolute -top-5 left-6 w-10 h-10 bg-brand-accent text-white font-display font-bold rounded-xl flex items-center justify-center shadow-lg">02</span>
+                    <h4 class="font-semibold text-lg text-white mt-4 mb-2">Ganhe Destaque</h4>
+                    <p class="text-xs text-brand-textMuted leading-relaxed">Seus veículos recebem posições altamente qualificadas e visualmente privilegiadas no app Auto Avaliar.</p>
+                </div>
+                <!-- Passo 3 -->
+                <div class="bg-brand-card/40 border border-brand-border/80 rounded-2xl p-6 relative">
+                    <span class="absolute -top-5 left-6 w-10 h-10 bg-brand-accent text-white font-display font-bold rounded-xl flex items-center justify-center shadow-lg">03</span>
+                    <h4 class="font-semibold text-lg text-white mt-4 mb-2">Apareça na Frente</h4>
+                    <p class="text-xs text-brand-textMuted leading-relaxed">Seu carro será exibido no topo das pesquisas de compra antes de qualquer concorrente na plataforma.</p>
+                </div>
+                <!-- Passo 4 -->
+                <div class="bg-brand-card/40 border border-brand-border/80 rounded-2xl p-6 relative">
+                    <span class="absolute -top-5 left-6 w-10 h-10 bg-brand-accent text-white font-display font-bold rounded-xl flex items-center justify-center shadow-lg">04</span>
+                    <h4 class="font-semibold text-lg text-white mt-4 mb-2">Venda Rápido</h4>
+                    <p class="text-xs text-brand-textMuted leading-relaxed">Comece a colher propostas qualificadas de lojistas reais.</p>
+                </div>
+                <!-- Passo 5 -->
+                <div class="bg-brand-card/40 border border-brand-border/80 rounded-2xl p-6 relative">
+                    <span class="absolute -top-5 left-6 w-10 h-10 bg-brand-accent text-white font-display font-bold rounded-xl flex items-center justify-center shadow-lg">05</span>
+                    <h4 class="font-semibold text-lg text-white mt-4 mb-2">Receba Propostas</h4>
+                    <p class="text-xs text-brand-textMuted leading-relaxed">Você receberá propostas de uma especialista da Vitrine G30 referente aos seus veículos que estão anunciados, podendo aceitar ou fazer contra propostas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing / Planos Disponíveis Section -->
+    <section id="planos" class="py-24 border-t border-brand-border/60 gradient-bg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            
+            <div class="max-w-3xl mx-auto text-center mb-12">
+                <span class="text-brand-accent font-bold uppercase text-sm tracking-wider">Tabela de Preços</span>
+                <h2 class="font-display text-3xl sm:text-5xl font-extrabold text-white mt-2">Escolha o seu Pacote de Giro</h2>
+                <p class="text-brand-textMuted mt-4 text-base">
+                    Preços transparentes para impulsionar suas vendas de repasses na Auto Avaliar.
+                </p>
+
+                <!-- Pricing Plan Toggle Buttons -->
+                <div class="inline-flex items-center gap-1.5 bg-brand-card border border-brand-border p-1.5 rounded-2xl mt-8">
+                    <button onclick="togglePricingMode('standard')" id="btn-pricing-standard" class="px-5 py-2.5 rounded-xl text-sm font-semibold transition-all">
+                        Tabela Padrão (PRO)
+                    </button>
+                    <button onclick="togglePricingMode('lions')" id="btn-pricing-lions" class="px-5 py-2.5 rounded-xl text-sm font-bold transition-all bg-brand-accent text-white shadow">
+                        🎁 Parceria Especial LIONS (50% OFF)
+                    </button>
+                </div>
+            </div>
+
+            <!-- Pricing Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-stretch max-w-6xl mx-auto">
+                
+                <!-- Plan 1: Bronze -->
+                <div class="bg-brand-card border border-brand-border rounded-3xl p-8 hover:border-brand-accent/30 transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-start mb-6">
+                            <div>
+                                <h4 class="font-display text-xl font-bold text-white">Plano BRONZE</h4>
+                                <p class="text-xs text-brand-textMuted mt-1">Ideal para experimentar os resultados</p>
+                            </div>
+                        </div>
+
+                        <!-- Price Section -->
+                        <div class="mb-6">
+                            <span class="text-3xl font-extrabold text-white">R$ 500</span>
+                            <span class="text-sm text-brand-textMuted">/mês</span>
+                            <p class="text-[11px] text-brand-accent font-medium mt-1 uppercase tracking-wider">Adicional: R$ 500 por veículo</p>
+                        </div>
+
+                        <!-- Features list -->
+                        <ul class="space-y-3 text-xs text-brand-textMuted border-t border-brand-border/60 pt-6">
+                            <li class="flex items-center gap-2">
+                                <svg class="w-4.5 h-4.5 text-brand-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                                <strong class="text-white">1 carro</strong> ativo em Destaque Mensal
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <svg class="w-4.5 h-4.5 text-brand-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                                3X mais visualizações e cliques qualificados
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <svg class="w-4.5 h-4.5 text-brand-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                                Suporte dedicado comercial e estratégico
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <svg class="w-4.5 h-4.5 text-brand-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                                Relatórios analíticos de performance semanais
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Plan 2: Prata -->
+                <div class="bg-brand-card border-2 border-brand-accent rounded-3xl p-8 hover:border-brand-accent/50 transition-all flex flex-col justify-between relative border-glow">
+                    <!-- Recommended badge -->
+                    <div class="absolute right-6 top-6 bg-brand-accent text-white text-[10px] uppercase font-bold px-3 py-1 rounded-full tracking-wider shadow">
+                        Super Economia
+                    </div>
+                    <div>
+                        <div class="flex justify-between items-start mb-6">
+                            <div>
+                                <h4 class="font-display text-2xl font-bold text-white">Plano PRATA</h4>
+                                <p class="text-xs text-brand-accent font-semibold mt-1">O pacote mais popular entre lojistas</p>
+                            </div>
+                        </div>
+
+                        <!-- Dynamic Price Section based on toggle -->
+                        <div class="mb-6">
+                            <span class="text-5xl font-black text-white" id="prata-price">R$ 600</span>
+                            <span class="text-sm text-brand-textMuted">/mês</span>
+                            <p class="text-[11px] text-brand-accent font-bold mt-1 uppercase tracking-wider" id="prata-additional">Adicional: R$ 200 por veículo</p>
+                            <span class="text-[10px] text-brand-textMuted line-through block mt-0.5" id="prata-old-price">Antes R$ 1.200/mês</span>
+                        </div>
+
+                        <!-- Features list -->
+                        <ul class="space-y-3 text-xs text-brand-textMuted border-t border-brand-border/60 pt-6">
+                            <li class="flex items-center gap-2">
+                                <svg class="w-4.5 h-4.5 text-brand-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                                <strong class="text-white">3 carros</strong> ativo em Destaque Mensal
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <svg class="w-4.5 h-4.5 text-brand-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                                3X mais visualizações e cliques qualificados
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <svg class="w-4.5 h-4.5 text-brand-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                                Suporte dedicado comercial e estratégico
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <svg class="w-4.5 h-4.5 text-brand-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                                Relatórios analíticos de performance semanais
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Plan 3: Ouro -->
+                <div class="bg-brand-card border border-brand-border rounded-3xl p-8 hover:border-brand-accent/30 transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="flex justify-between items-start mb-6">
+                            <div>
+                                <h4 class="font-display text-xl font-bold text-white">Plano OURO</h4>
+                                <p class="text-xs text-brand-textMuted mt-1">Para quem quer escala e lucro máximo</p>
+                            </div>
+                        </div>
+
+                        <!-- Dynamic Price Section based on toggle -->
+                        <div class="mb-6">
+                            <span class="text-4xl font-extrabold text-white" id="ouro-price">R$ 1.050</span>
+                            <span class="text-sm text-brand-textMuted">/mês</span>
+                            <p id="ouro-additional" class="text-[11px] text-brand-accent font-medium mt-1 uppercase tracking-wider">Adicional: R$ 175 por veículo</p>
+                            <span class="text-[10px] text-brand-textMuted line-through block mt-0.5" id="ouro-old-price">Antes R$ 2.100/mês</span>
+                        </div>
+
+                        <!-- Features list -->
+                        <ul class="space-y-3 text-xs text-brand-textMuted border-t border-brand-border/60 pt-6">
+                            <li class="flex items-center gap-2">
+                                <svg class="w-4.5 h-4.5 text-brand-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                                <strong class="text-white">6 carros</strong> ativos em Destaque Mensal
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <svg class="w-4.5 h-4.5 text-brand-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                                3X mais visualizações e cliques qualificados
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <svg class="w-4.5 h-4.5 text-brand-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                                Suporte dedicado comercial e estratégico
+                            </li>
+                            <li class="flex items-center gap-2">
+                                <svg class="w-4.5 h-4.5 text-brand-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                                Relatórios analíticos de performance semanais
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Alerta de Exclusividade -->
+            <div class="max-w-3xl mx-auto mt-12 bg-brand-accent/5 border border-brand-accent/20 rounded-2xl p-6 text-center">
+                <p class="text-xs text-brand-textMuted leading-relaxed">
+                    ⚠️ <strong class="text-white">Aviso Importante:</strong> A tabela promocional <strong class="text-brand-accent">LIONS com 50% OFF</strong> é uma condição comercial especial e estes preços são exclusivamente para quem é LIONS. Os descontos serão validados pela nossa equipe no momento do cadastro.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="py-24 border-t border-brand-border/60 bg-brand-dark/20">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="font-display text-2xl sm:text-3xl font-bold text-white text-center mb-12">Dúvidas Frequentes</h2>
+            
+            <div class="space-y-4">
+                <!-- FAQ item 1 -->
+                <div class="bg-brand-card border border-brand-border rounded-2xl p-6">
+                    <h4 class="font-semibold text-white mb-2">Preciso de integrações de TI para usar a Vitrine G30?</h4>
+                    <p class="text-xs text-brand-textMuted leading-relaxed">
+                        Não! Um dos grandes benefícios da Vitrine G30 é que não há necessidade de lidar com integrações de estoque ou sistemas complexos de tecnologia. Nosso processo é extremamente simples, rápido e direto para qualquer equipe comercial de concessionárias ou lojistas.
+                    </p>
+                </div>
+
+                <!-- FAQ item 2 -->
+                <div class="bg-brand-card border border-brand-border rounded-2xl p-6">
+                    <h4 class="font-semibold text-white mb-2">Quem são os compradores que vão ver meus veículos?</h4>
+                    <p class="text-xs text-brand-textMuted leading-relaxed">
+                        Seus carros ficarão visíveis para mais de 27.000 lojistas cadastrados e ativos de forma recorrente na Auto Avaliar, que constitui o maior marketplace B2B de repasses da América Latina. O tráfego de visualizações é composto inteiramente por compradores profissionais qualificados e prontos para fechar transações rápidas.
+                    </p>
+                </div>
+
+                <!-- FAQ item 3 -->
+                <div class="bg-brand-card border border-brand-border rounded-2xl p-6">
+                    <h4 class="font-semibold text-white mb-2">Qual o tempo estimado de venda do veículo em Destaque?</h4>
+                    <p class="text-xs text-brand-textMuted leading-relaxed">
+                        De acordo com dados estatísticos históricos de performance da nossa plataforma, carros anunciados utilizando a Vitrine G30 com destaque de topo vendem em média de 2 a 5 dias. Comparativamente, anúncios sem destaque levam entre 15 e 20 dias para rotacionar.
+                    </p>
+                </div>
+
+                <!-- FAQ item 4 -->
+                <div class="bg-brand-card border border-brand-border rounded-2xl p-6">
+                    <h4 class="font-semibold text-white mb-2">Como funciona a tabela de 50% de desconto LIONS?</h4>
+                    <p class="text-xs text-brand-textMuted leading-relaxed">
+                        A promoção exclusiva LIONS é uma cortesia comercial concedida apenas aos membros credenciados do respectivo ecossistema de parceiros. Ao contratar o plano com desconto, nossa equipe de onboarding entrará em contato para validar os detalhes do seu credenciamento comercial.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-brand-dark border-t border-brand-border py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6">
+            <div class="flex items-center gap-3">
+                <!-- Logotipo Oficial da Vitrine G30 do GitHub com Fallback SVG no Footer -->
+                <div class="flex items-center">
+                    <img src="https://raw.githubusercontent.com/raissa-ux/G30/d814c979b02a0c4ec3d55b48aa075e1b61c6f515/VITRINE-G30.png" 
+                         alt="Vitrine G30 Logo" 
+                         class="h-8 w-auto object-contain" 
+                         onerror="this.style.display='none'; document.getElementById('footer-svg-fallback').classList.remove('hidden');">
+                    
+                    <svg id="footer-svg-fallback" class="w-8 h-8 text-brand-accent hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"></path>
+                    </svg>
+                </div>
+            </div>
+            <p class="text-xs text-brand-textMuted text-center md:text-right">
+                © 2026 Vitrine G30. Todos os direitos reservados. Uma parceria exclusiva G30 AI & Auto Avaliar.
+            </p>
+        </div>
+    </footer>
+    
+    <!-- Scripts de Lógica Interativa -->
+    <script>
+        // Variáveis de estado
+        let pricingMode = 'lions'; // Visualização padrão da tabela
+
+        // Configurações de Planos e Preços
+        const prices = {
+            standard: {
+                Bronze: { price: "R$ 500", additional: "Adicional: R$ 500 por veículo", old: "" },
+                Prata: { price: "R$ 1.200", additional: "Adicional: R$ 400 por veículo", old: "" },
+                Ouro: { price: "R$ 2.100", additional: "Adicional: R$ 350 por veículo", old: "" }
+            },
+            lions: {
+                Bronze: { price: "R$ 500", additional: "Adicional: R$ 500 por veículo", old: "Antes R$ 500/mês" },
+                Prata: { price: "R$ 600", additional: "Adicional: R$ 200 por veículo", old: "Antes R$ 1.200/mês" },
+                Ouro: { price: "R$ 1.050", additional: "Adicional: R$ 175 por veículo", old: "Antes R$ 2.100/mês" }
+            }
+        };
+
+        // Alternador de Tabelas de Preços (Standard vs LIONS)
+        function togglePricingMode(mode) {
+            pricingMode = mode;
+
+            const btnStandard = document.getElementById('btn-pricing-standard');
+            const btnLions = document.getElementById('btn-pricing-lions');
+
+            if (mode === 'standard') {
+                btnStandard.className = "px-5 py-2.5 rounded-xl text-sm font-bold transition-all bg-brand-accent text-white shadow";
+                btnLions.className = "px-5 py-2.5 rounded-xl text-sm font-semibold transition-all text-brand-textMuted hover:text-white";
+            } else {
+                btnLions.className = "px-5 py-2.5 rounded-xl text-sm font-bold transition-all bg-brand-accent text-white shadow";
+                btnStandard.className = "px-5 py-2.5 rounded-xl text-sm font-semibold transition-all text-brand-textMuted hover:text-white";
+            }
+
+            // Atualiza os conteúdos de texto no DOM para os planos Prata & Ouro
+            document.getElementById('prata-price').innerText = prices[mode].Prata.price;
+            document.getElementById('prata-additional').innerText = prices[mode].Prata.additional;
+            document.getElementById('prata-old-price').innerText = prices[mode].Prata.old;
+
+            document.getElementById('ouro-price').innerText = prices[mode].Ouro.price;
+            document.getElementById('ouro-additional').innerText = prices[mode].Ouro.additional;
+            document.getElementById('ouro-old-price').innerText = prices[mode].Ouro.old;
+        }
+
+        // Inicializa estado padrão ao carregar
+        window.onload = function() {
+            togglePricingMode('lions'); // Define tabela LIONS como padrão ativa
+        }
+    </script>
+</body>
+</html>
